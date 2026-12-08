@@ -5,6 +5,9 @@ test_format = 1.0
 # no path to change
 exclude = ["change_url"]
 
+    # Required password question has no default; give CI a value.
+    password = "ci-domain-watchdog"
+
     [default.curl_tests]
 
         main.path = "/"

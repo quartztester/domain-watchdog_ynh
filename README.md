@@ -4,7 +4,7 @@ It shall NOT be edited by hand.
 -->
 
 <h1>
-  <img src="https://raw.githubusercontent.com/YunoHost/apps/main/logos/domain-watchdog.png" width="32px" alt="Logo of Domain Watchdog">
+  <img src="https://raw.githubusercontent.com/quartztester/domain-watchdog_ynh/main/logos/domain-watchdog.png" width="32px" alt="Logo of Domain Watchdog">
   Domain Watchdog, packaged for YunoHost
 </h1>
 
